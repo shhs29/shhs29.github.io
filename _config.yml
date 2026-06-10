@@ -7,8 +7,8 @@ version: 2
 
 # Personal info
 name: Shweta Ann Jacob
-title: Data Analyst/Software Developer
-email: shweta.jacob@ontariotechu.net
+title: Software Developer - AI
+email: shwetaaj59@gmail.com
 website: https://www.linkedin.com/in/shweta-ann-jacob/
 
 # Dark Mode (true/false/never)
@@ -62,10 +62,22 @@ content:
      layout: list # Type of content section (list/text)
      content:
         - layout: left
+          title: Siemens Electronic Design and Automation
+          sub_title: Software Developer - AI
+          link: https://www.siemens.com/en-us/company/electronic-design-automation/
+          caption: July 2024 - Present
+          quote: >
+            Electronics Design Automation
+          description: | # this will include new lines to allow paragraphs
+            - Designed and implemented advanced query processing capabilities including command validation, acronym expansion, synonym mapping, and multi-query generation to improve retrieval accuracy and RAG performance.
+            - Participate in design reviews and technical discussions to ensure alignment across teams.
+            - Collaborated with stakeholders to define search requirements and continuously improve retrieval performance based on user feedback.
+
+        - layout: left
           title: Red Wireless
           sub_title: Data Analyst
           link: https://www.redwireless.ca/
-          caption: September 2023 - Present
+          caption: September 2023 - July 2024
           quote: >
             Rogers Authorized Dealer
           description: | # this will include new lines to allow paragraphs
