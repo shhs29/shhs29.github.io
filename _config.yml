@@ -63,15 +63,26 @@ content:
      content:
         - layout: left
           title: Siemens Electronic Design and Automation
+          sub_title: Software Engineering Manager - AI Platform
+          link: https://www.siemens.com/en-us/products/fuse-eda-ai-system/
+          caption: June 2026 - Present
+          quote: >
+            Electronics Design Automation
+          description: | # this will include new lines to allow paragraphs
+            - Led a team of 9 engineers delivering AI features for central AI Platform for EDA.
+          
+        - layout: left
+          title: Siemens Electronic Design and Automation
           sub_title: Software Developer - AI
-          link: https://www.siemens.com/en-us/company/electronic-design-automation/
-          caption: July 2024 - Present
+          link: https://www.siemens.com/en-us/products/fuse-eda-ai-system/
+          caption: July 2024 - June 2026
           quote: >
             Electronics Design Automation
           description: | # this will include new lines to allow paragraphs
             - Designed and implemented advanced query processing capabilities including command validation, acronym expansion, synonym mapping, and multi-query generation to improve retrieval accuracy and RAG performance.
             - Participate in design reviews and technical discussions to ensure alignment across teams.
             - Collaborated with stakeholders to define search requirements and continuously improve retrieval performance based on user feedback.
+
 
         - layout: left
           title: Red Wireless
