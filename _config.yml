@@ -55,7 +55,7 @@ additional_links:
 # about_title: About Me
 about_profile_image: images/profile.jpeg
 about_content: | # this will include new lines to allow paragraphs
-  Experienced Data Analyst with a strong foundation in software development and analyzing and interpreting complex datasets. Three-plus years of experience in building scalable and robust applications using agile methodologies and test-driven development. Proficient in leveraging programming skills to extract meaningful insights and optimize data-driven processes. Proven ability to collaborate with cross-functional teams to understand business needs and provide innovative solutions. Seeking to bring a unique blend of data analysis and software development expertise to a challenging role as a Data Analyst.
+    Engineering manager leading a team of 9 engineers building AI capabilities at Siemens EDA. Six years of experience developing scalable software and machine learning systems using agile and test-driven practices. Combines hands-on technical depth with team leadership and close collaboration with cross-functional stakeholders.
 
 content:
    - title: Industry Experience # Title for the section
