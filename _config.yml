@@ -55,7 +55,7 @@ additional_links:
 # about_title: About Me
 about_profile_image: images/profile.jpeg
 about_content: | # this will include new lines to allow paragraphs
-    Engineering manager leading a team of 9 engineers building AI capabilities at Siemens EDA. Six years of experience developing scalable software and machine learning systems using agile and test-driven practices. Combines hands-on technical depth with team leadership and close collaboration with cross-functional stakeholders.
+    Engineering manager leading a team of 12 engineers building AI capabilities at Siemens EDA. Six years of experience developing scalable software and machine learning systems using agile and test-driven practices. Combines hands-on technical depth with team leadership and close collaboration with cross-functional stakeholders.
 
 content:
    - title: Industry Experience # Title for the section
@@ -69,7 +69,7 @@ content:
           quote: >
             Electronics Design Automation
           description: | # this will include new lines to allow paragraphs
-            - Led a team of 9 engineers delivering AI features for central AI Platform for EDA.
+            - Lead a team of 12 engineers delivering AI features for central AI Platform for EDA.
           
         - layout: left
           title: Siemens Electronic Design and Automation
